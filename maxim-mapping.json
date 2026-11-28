@@ -1,0 +1,192 @@
+[
+  {
+    "target": "10.mp3",
+    "event": "Turning on",
+    "source": "30sound_power_on.mp3"
+  },
+  {
+    "target": "20.mp3",
+    "event": "Turning off",
+    "source": "29sound_power_off.mp3"
+  },
+  {
+    "target": "30.mp3",
+    "event": "Please remove the robot vacuum from the station before turning it off",
+    "source": "54sound_exception_charging_to_power_off.mp3"
+  },
+  {
+    "target": "40.mp3",
+    "event": "Starting to restore factory settings.",
+    "source": "37sound_reset_factory_config_starting.mp3"
+  },
+  {
+    "target": "50.mp3",
+    "event": "System reset successfully.",
+    "source": "38sound_reset_factory_config_successful.mp3"
+  },
+  {
+    "target": "90.mp3",
+    "event": "Connecting to the network",
+    "source": "41sound_connecting_network.mp3"
+  },
+  {
+    "target": "100.mp3",
+    "event": "Network connected successfully.",
+    "source": "42sound_connected.mp3"
+  },
+  {
+    "target": "110.mp3",
+    "event": "Starting a scheduled cleanup",
+    "source": "1sound_appoint_global_clean_start.mp3"
+  },
+  {
+    "target": "130.mp3",
+    "event": "Start cleanup.",
+    "source": "11sound_global_clean_start.mp3"
+  },
+  {
+    "target": "150.mp3",
+    "event": "Custom cleanup starts.",
+    "source": "13sound_area_clean_start.mp3"
+  },
+  {
+    "target": "152.mp3",
+    "event": "Custom cleanup starts.",
+    "source": "13sound_area_clean_start.mp3"
+  },
+  {
+    "target": "160.mp3",
+    "event": "Start to quickly create a map",
+    "source": "15sound_build_map_start.mp3"
+  },
+  {
+    "target": "170.mp3",
+    "event": "Paused",
+    "source": "19sound_pause_sweep_clean.mp3"
+  },
+  {
+    "target": "180.mp3",
+    "event": "Continue cleanup.",
+    "source": "17sound_continue_sweep_clean.mp3"
+  },
+  {
+    "target": "190.mp3",
+    "event": "Cleanup resumes",
+    "source": "27sound_broken_charging_completed_to_sweep.mp3"
+  },
+  {
+    "target": "200.mp3",
+    "event": "Map creation is being resumed",
+    "source": "73sound_build_map_continue.mp3"
+  },
+  {
+    "target": "202.mp3",
+    "event": "Mapping ended.",
+    "source": "16sound_build_map_finish.mp3"
+  },
+  {
+    "target": "210.mp3",
+    "event": "Clean up completed, and return to the station to charge.",
+    "source": "21sound_sweep_clean_finish_to_charging.mp3"
+  },
+  {
+    "target": "230.mp3",
+    "event": "Start returning to the station to charge.",
+    "source": "24sound_go_charge.mp3"
+  },
+  {
+    "target": "250.mp3",
+    "event": "Low battery, returning to the station to charge.",
+    "source": "23sound_battery_low_to_charging.mp3"
+  },
+  {
+    "target": "290.mp3",
+    "event": "Low battery, the robot vacuum needs to be charged.",
+    "source": "51sound_exception_low_power.mp3"
+  },
+  {
+    "target": "300.mp3",
+    "event": "Low battery, the robot vacuum will be turned off.",
+    "source": "71sound_exception_low_power_off.mp3"
+  },
+  {
+    "target": "310.mp3",
+    "event": "Start charging.",
+    "source": "26sound_charging_start.mp3"
+  },
+  {
+    "target": "320.mp3",
+    "event": "Stop returning to the station to charge",
+    "source": "25sound_stop_charge.mp3"
+  },
+  {
+    "target": "410.mp3",
+    "event": "The dust compartment has been removed",
+    "source": "31sound_dust_box_take_out.mp3"
+  },
+  {
+    "target": "420.mp3",
+    "event": "The dust compartment has been installed.",
+    "source": "33sound_dust_box_installed.mp3"
+  },
+  {
+    "target": "440.mp3",
+    "event": "Updated successfully",
+    "source": "93sound_upgrade_success.mp3"
+  },
+  {
+    "target": "450.mp3",
+    "event": "Couldn't update, please try again.",
+    "source": "157sound_could_not_update.mp3"
+  },
+  {
+    "target": "460.mp3",
+    "event": "System updating, please try again later",
+    "source": "56sound_exception_upgrading.mp3"
+  },
+  {
+    "target": "470.mp3",
+    "event": "The robot vacuum is repositioning. Please stay away.",
+    "source": "114sound_wait_for_position_ing.mp3"
+  },
+  {
+    "target": "520.mp3",
+    "event": "The robot vacuum is here.",
+    "source": "43sound_I_am_here.mp3"
+  },
+  {
+    "target": "630.mp3",
+    "event": "Wipe the cliff sensors clean and move the robot vacuum to a new location to start.",
+    "source": "62sound_exception_cliff.mp3"
+  },
+  {
+    "target": "650.mp3",
+    "event": "Bumper error, please check if the bumper can rebound properly.",
+    "source": "63sound_exception_bumper.mp3"
+  },
+  {
+    "target": "670.mp3",
+    "event": "Laser sensor error, please check and clean",
+    "source": "59sound_exception_radar_shading.mp3"
+  },
+  {
+    "target": "720.mp3",
+    "event": "The robot vacuum is stuck, please move it to a new location to start.",
+    "source": "64sound_exception_trapped.mp3"
+  },
+  {
+    "target": "730.mp3",
+    "event": "The robot vacuum is suspended. Please move it to a new location to start.",
+    "source": "53sound_exception_robot_dangling.mp3"
+  },
+  {
+    "target": "740.mp3",
+    "event": "The robot vacuum is tilted. Please move it to a new location to start.",
+    "source": "52sound_exception_robot_tilted.mp3"
+  },
+  {
+    "target": "780.mp3",
+    "event": "Detected that the vacuum mop is in a restricted area. Please move the vacuum mop out of this area.",
+    "source": "127sound_start_in_virtual_area.mp3"
+  }
+]
