@@ -5,7 +5,7 @@ Russian custom voice pack for Xiaomi Robot Vacuum X20 Max (d109gl). Adult langua
 
 ## Скачать
 
-- **[Скачать «Кирилл 18+»](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29/X20-Max-Kirill-18plus.zip)**
+- **[Скачать «Кирилл 18+»](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/X20-Max-Kirill-18plus.zip)**
 - [Все выпуски и контрольные суммы](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases).
 
 ZIP содержит 101 MP3-файл. **Это озвучка пылесоса, не APK, не прошивка и не голос Марии.** В репликах есть ненормативная лексика.
