@@ -2,26 +2,12 @@
   "date": "2026-11-29",
   "model": "xiaomi.vacuum.d109gl",
   "firmware": "4.5.6_0406",
-  "kirill_fallback_events": [
-    "815",
-    "816",
-    "817",
-    "818",
-    "900",
-    "910"
-  ],
   "files": {
     "X20-Max-Kirill-18plus.zip": {
       "entries": 101,
       "all_audio_decoded": true,
       "size": 3437492,
       "sha256": "a59d05a1c442d7ec95c3b503be92f753e30cf378160d1897f9ccca5da7737e5c"
-    },
-    "X20-Max-Maxim-18plus.zip": {
-      "entries": 101,
-      "all_audio_decoded": true,
-      "size": 1682909,
-      "sha256": "00a2e2fe043c7ad37aa0e759fdcb4bd73da9becff356e196f06b6c235c14bc07"
     }
   }
 }
