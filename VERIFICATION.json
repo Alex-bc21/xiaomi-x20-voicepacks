@@ -1,13 +1,27 @@
 {
-  "date": "2026-11-29",
+  "verified_on": "2026-12-22",
   "model": "xiaomi.vacuum.d109gl",
-  "firmware": "4.5.6_0406",
+  "installation_receipt_date": "2026-11-29",
+  "installation_size_and_md5_match": true,
+  "installation_repeated": false,
+  "all_events_listening_test": false,
   "files": {
     "X20-Max-Kirill-18plus.zip": {
       "entries": 101,
+      "spoken_lines": 99,
+      "signals": 2,
       "all_audio_decoded": true,
-      "size": 3437492,
-      "sha256": "a59d05a1c442d7ec95c3b503be92f753e30cf378160d1897f9ccca5da7737e5c"
+      "zip_crc_ok": true,
+      "size": 3548988,
+      "sha256": "07ccb069dbe30ad90a1ea481b24416277ec11e70302178b252aff0bab5977d33",
+      "changed_ids": [
+        815,
+        816,
+        817,
+        818,
+        900,
+        910
+      ]
     }
   }
 }
