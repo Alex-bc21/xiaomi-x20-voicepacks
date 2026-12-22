@@ -4,16 +4,16 @@ Russian custom voice pack for Xiaomi Robot Vacuum X20 Max (d109gl). Adult langua
 
 ## Завантаження
 
-- [X20-Max-Kirill-18plus.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/X20-Max-Kirill-18plus.zip)
-- [X20-Voicepacks-materials-2026.11.29.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/X20-Voicepacks-materials-2026.11.29.zip)
+- [X20-Max-Kirill-18plus.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/X20-Max-Kirill-18plus.zip)
+- [X20-Voicepacks-materials-2026.12.22.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/X20-Voicepacks-materials-2026.12.22.zip)
 
-[SHA-256](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/SHA256SUMS.txt) · [Усі випуски](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases)
+[SHA-256](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/SHA256SUMS.txt) · [Усі випуски](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases)
 
 Поділитися: [сторінка проєкту](https://github.com/Alex-bc21/xiaomi-x20-voicepacks). [Повідомити про помилку](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/issues). Обліковий запис GitHub для публічних завантажень не потрібний.
 
-**Перевірено встановлення на d109gl / прошивці 4.5.6_0406. Інші моделі не підтверджені.**
+**Попередній випуск · Xiaomi X20 Max (d109gl). Встановлення перевірено на цій моделі.**
 
-Пакет «Кирилл 18+» містить **101 MP3** із ненормативною лексикою. Це озвучка пилососа, а не APK, прошивка чи голос Марії.
+Озвучка «Кирилл 18+» містить **99 російськомовних реплік із ненормативною лексикою та два звукові сигнали**. У [випуску від 22 грудня](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/tag/v2026.12.22-kirill) оновлено шість повідомлень про обслуговування, базу та килим.
 
 ## Встановлення
 
@@ -29,6 +29,6 @@ Russian custom voice pack for Xiaomi Robot Vacuum X20 Max (d109gl). Adult langua
 
 ## Перевірки та матеріали
 
-Перевірено CRC, 101 унікальне ім’я MP3, декодування всіх звуків і SHA-256. Історія встановлення підтверджує прийняття пакета пристроєм; команду пробного відтворення прийнято. Незалежного прослуховування всіх 101 події не виконано. Під час публікації повторного встановлення не було.
+Перевірено CRC, 101 унікальне ім’я MP3, декодування всіх звуків і SHA-256. Розмір і контрольна сума архіву збігаються з даними підтвердженого встановлення від 29 листопада 2026 року. Пристрій прийняв команду пробного відтворення. Незалежного прослуховування всіх 101 події не виконано. Під час публікації повторного встановлення не було.
 
-[Сценарій Кирила](SCRIPT.md), `kirill-script.json`, `VERIFICATION.json`, `SHA256SUMS.txt` і архів матеріалів доступні окремо. Репліки залишаються російською. Установщик належить його автору й завантажується окремо. Ліцензію на переробку пакета окремо не призначено.
+[Сценарій Кирила](SCRIPT.md), `kirill-script.json`, `VERIFICATION.json`, `SHA256SUMS.txt` і архів матеріалів доступні окремо. Репліки залишаються російською. Інструмент для встановлення належить його автору й завантажується окремо. Ліцензію на переробку пакета окремо не призначено.

@@ -4,16 +4,16 @@ Russian custom voice pack for Xiaomi Robot Vacuum X20 Max (d109gl). Adult langua
 
 ## Downloads
 
-- [X20-Max-Kirill-18plus.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/X20-Max-Kirill-18plus.zip)
-- [X20-Voicepacks-materials-2026.11.29.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/X20-Voicepacks-materials-2026.11.29.zip)
+- [X20-Max-Kirill-18plus.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/X20-Max-Kirill-18plus.zip)
+- [X20-Voicepacks-materials-2026.12.22.zip](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/X20-Voicepacks-materials-2026.12.22.zip)
 
-[SHA-256](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.11.29-kirill/SHA256SUMS.txt) · [All releases](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases)
+[SHA-256](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/download/v2026.12.22-kirill/SHA256SUMS.txt) · [All releases](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases)
 
 Share the [project page](https://github.com/Alex-bc21/xiaomi-x20-voicepacks). [Report an issue](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/issues). Public downloads do not require a GitHub account.
 
-**Installation verified on d109gl / firmware 4.5.6_0406. Other models are unverified.**
+**Prerelease · Xiaomi X20 Max (d109gl). Installation verified on this model.**
 
-The “Кирилл 18+” pack contains **101 MP3 files** with profanity. It is a vacuum voice pack, not an APK, firmware or Maria voice.
+The “Кирилл 18+” pack contains **99 Russian voice lines with explicit language and two audio signals**. The [22 December release](https://github.com/Alex-bc21/xiaomi-x20-voicepacks/releases/tag/v2026.12.22-kirill) updates six prompts about maintenance, the dock and carpet.
 
 ## Installation
 
@@ -29,6 +29,6 @@ Do not publish tokens, cookies, DID, .env, authentication state or signed Xiaomi
 
 ## Verification and materials
 
-CRC, 101 unique MP3 names, decoding of all audio files and SHA-256 were checked. Installation history confirms the device accepted the pack; a test playback command was accepted. All 101 events were not independently checked by listening. Installation was not repeated during publication.
+CRC, 101 unique MP3 names, decoding of all audio files and SHA-256 were checked. The archive size and checksum match the installation receipt dated 29 November 2026. The device accepted a test playback command. The checks did not include listening to every event. Installation was not repeated during publication.
 
 [Kirill script](SCRIPT.md), `kirill-script.json`, `VERIFICATION.json`, `SHA256SUMS.txt` and the materials archive are available separately. Spoken lines remain in Russian. The installer belongs to its author and is downloaded separately. No separate adaptation license has been assigned to this pack.
